@@ -1,0 +1,55 @@
+/* TYPING TEXT STYLE */
+.typing-text {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #10b981; /* emerald green */
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 0.5px;
+}
+
+/* CURSOR (|) BLINK EFFECT */
+.typing-text::after {
+  content: "|";
+  margin-left: 5px;
+  color: #10b981;
+
+  animation: blink 0.8s infinite;
+}
+
+/* BLINK ANIMATION */
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* OPTIONAL: SMOOTH TEXT APPEAR */
+.typing-animate {
+  animation: fadeInUp 0.5s ease-in-out;
+}
+
+/* FADE UP ANIMATION */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .typing-text {
+    font-size: 1.4rem;
+  }
+}

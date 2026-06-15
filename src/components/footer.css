@@ -1,0 +1,92 @@
+.footer {
+  background: #0f0f0f;
+  color: white;
+  padding: 80px 0 20px;
+}
+
+/* GRID */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* LEFT */
+.footer-left h2 {
+  font-size: 40px;
+  color: green;
+}
+
+.footer-left h3 {
+  margin-top: 10px;
+  font-size: 22px;
+}
+
+.footer-left p {
+  margin-top: 15px;
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* LINKS */
+.footer-links h4,
+.footer-contact h4,
+.footer-newsletter h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: #aaa;
+}
+
+.footer-links li:hover {
+  color: green;
+}
+
+/* CONTACT */
+.footer-contact p {
+  margin-bottom: 8px;
+  color: #aaa;
+}
+
+/* NEWSLETTER */
+.footer-newsletter input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.footer-newsletter button {
+  width: 100%;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.footer-newsletter button:hover {
+  background: #00a86b;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  border-top: 1px solid #222;
+  padding-top: 15px;
+  color: #777;
+  font-size: 13px;
+}

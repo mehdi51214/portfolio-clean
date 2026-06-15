@@ -1,0 +1,93 @@
+.pricing {
+  padding: 90px 80px;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* HEADER */
+.pricing h2 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.pricing p {
+  color: gray;
+  margin-bottom: 50px;
+}
+
+/* CONTAINER */
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.pricing-card {
+  background: #f9f9f9;
+  padding: 40px 30px;
+  width: 300px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+/* HOVER */
+.pricing-card:hover {
+  transform: translateY(-10px);
+  background: white;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* HIGHLIGHT CARD */
+.pricing-card.highlight {
+  background: #111;
+  color: white;
+  transform: scale(1.05);
+}
+
+.pricing-card.highlight h1,
+.pricing-card.highlight h3,
+.pricing-card.highlight span,
+.pricing-card.highlight li {
+  color: white;
+}
+
+/* PRICE */
+.pricing-card h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.pricing-card span {
+  color: gray;
+}
+
+/* LIST */
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.pricing-card ul li {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* BUTTON */
+.pricing-card button {
+  padding: 10px 20px;
+  border: none;
+  background: green;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pricing-card button:hover {
+  background: darkgreen;
+}

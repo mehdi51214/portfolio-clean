@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #0f0f0f;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo span {
+  background: green;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.nav-links li:hover {
+  color: green;
+}
+.btn {
+  background: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  min-height: 80vh;
+  gap: 50px;
+}
+
+/* LEFT SIDE */
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h4 {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.hero-left h1 {
+  font-size: 50px;
+}
+
+.hero-left h1 span {
+  color: green;
+}
+
+.hero-left h2 {
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+.hero-left h3 {
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+.hero-left p {
+  margin-top: 15px;
+  max-width: 500px;
+  color: #555;
+}
+
+/* BUTTON */
+.hero-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: darkgreen;
+  transform: scale(1.05);
+}
+
+/* RIGHT SIDE */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* IMAGE CIRCLE FIX */
+.hero-right img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid green;
+}
+
+.services {
+  padding: 80px 60px;
+  background: #f9f9f9;
+}
+
+/* HEADER */
+.services-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-header h2 {
+  font-size: 40px;
+}
+
+.services-header p {
+  color: gray;
+  margin-top: 10px;
+}
+
+.services-header button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.services-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.service-card {
+  background: white;
+  padding: 25px;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.service-card h3 {
+  color: green;
+}
+
+.service-card h4 {
+  margin: 10px 0;
+}
+
+.service-card p {
+  color: gray;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.service-card span {
+  display: inline-block;
+  margin-top: 15px;
+  color: green;
+  cursor: pointer;
+}

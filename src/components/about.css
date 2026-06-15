@@ -1,0 +1,89 @@
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 90px 80px;
+  gap: 60px;
+  background: #f4f6f8; /* 🔥 LIGHT BACKGROUND */
+}
+
+/* LEFT SIDE */
+.about-left {
+  flex: 1;
+}
+
+.about-left h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+/* CARDS GRID */
+.about-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* CARD STYLE (IMPROVED) */
+.about-card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  background: #ffffff;
+}
+
+/* RIGHT SIDE */
+.about-right {
+  flex: 1;
+}
+
+.about-right h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.about-right p {
+  color: gray;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* STATS */
+.about-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.stat {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  flex: 1;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.stat:hover {
+  transform: translateY(-6px);
+}
+
+.stat h4 {
+  font-size: 26px;
+  color: green;
+}
+
+.stat span {
+  font-size: 13px;
+  color: gray;
+}
